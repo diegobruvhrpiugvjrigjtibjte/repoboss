@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://repoboss.pages.dev"><b>Website</b></a> ·
+  <a href="https://repoboss.vaultsemplice.com"><b>Website</b></a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#put-a-real-ai-agent-to-the-test">AI agents</a> ·
   <a href="#real-results">Real results</a> ·
@@ -449,4 +449,4 @@ PR. To report a security issue, see [SECURITY.md](SECURITY.md).
 **Continuous integration:** the CI workflow lives in `ci/github-actions.yml`. Copy it to
 `.github/workflows/ci.yml` to enable it, including the Docker job.
 
-MIT License, see [LICENSE](LICENSE). Website: **https://repoboss.pages.dev**
+MIT License, see [LICENSE](LICENSE). Website: **https://repoboss.vaultsemplice.com**
